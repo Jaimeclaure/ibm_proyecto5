@@ -73,7 +73,11 @@ textarea {
 }
 
 .profile_name {
-  color: var(--teal-dark);
+  display: inline-block;
+  padding: 2px 7px;
+  border-radius: 7px;
+  background: var(--teal-dark);
+  color: #f0f0f0;
   font-family: "Manrope", sans-serif;
   font-size: 1.2rem;
   font-weight: 800;
@@ -120,7 +124,9 @@ textarea {
 }
 
 .main-nav a:hover,
-.main-nav a:focus-visible {
+.main-nav a:focus-visible,
+.topmenu a:hover,
+.topmenu a:focus-visible {
   color: var(--teal);
   font-weight: bold;
   text-decoration: underline;
@@ -284,7 +290,7 @@ h3 {
 
 .skills-grid {
   display: grid;
-  grid-template-columns: repeat(6, minmax(0, 1fr));
+  grid-template-columns: repeat(5, minmax(0, 1fr));
   gap: 17px;
 }
 
@@ -306,15 +312,12 @@ h3 {
 }
 
 .skill-logo {
-  display: inline-grid;
+  display: block;
   width: 53px;
   height: 53px;
-  place-items: center;
-  margin-bottom: 15px;
+  margin: 0 auto 15px;
   border-radius: 17px;
-  font-family: "Manrope", sans-serif;
-  font-size: 1.05rem;
-  font-weight: 800;
+  object-fit: contain;
 }
 
 .logo-html {
@@ -329,8 +332,6 @@ h3 {
 
 .logo-js {
   background: #fff7d9;
-  color: #987600;
-  font-size: 0.9rem;
 }
 
 .logo-python {
@@ -340,14 +341,6 @@ h3 {
 
 .logo-react {
   background: #e9f6f7;
-  color: #2793a4;
-  font-size: 1.55rem;
-}
-
-.logo-sql {
-  background: #f0edff;
-  color: #6654b5;
-  font-size: 0.8rem;
 }
 
 .skill-card h3 {
@@ -600,11 +593,14 @@ h3 {
   font-size: 0.72rem;
 }
 
-.home-button {
+.iconbutton {
   position: fixed;
   z-index: 9;
   right: 24px;
   bottom: 24px;
+}
+
+.home-button {
   display: grid;
   width: 50px;
   height: 50px;
@@ -851,9 +847,12 @@ h3 {
     width: 100%;
   }
 
-  .home-button {
+  .iconbutton {
     right: 16px;
     bottom: 16px;
+  }
+
+  .home-button {
     width: 46px;
     height: 46px;
     border-radius: 14px;

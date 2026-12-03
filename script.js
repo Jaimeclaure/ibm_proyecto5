@@ -26,7 +26,7 @@ function addRecommendation() {
   }
 
   const card = document.createElement("article");
-  card.className = "recommendation-card";
+  card.className = "recommendation recommendation-card";
 
   const quoteMark = document.createElement("span");
   quoteMark.className = "quote-mark";

@@ -39,7 +39,7 @@
         </a>
       </div>
 
-      <nav class="main-nav" aria-label="Main navigation">
+      <nav class="main-nav topmenu" aria-label="Main navigation">
         <a href="#about-me">About Me</a>
         <a href="#projects">Project Details</a>
         <a href="#skills">Skills</a>
@@ -83,35 +83,30 @@
           <p>A practical toolkit for turning ideas into reliable experiences.</p>
         </div>
         <div class="skills-grid">
-          <article class="skill-card">
-            <span class="skill-logo logo-html" aria-hidden="true">5</span>
+          <article class="skill skill-card">
+            <img class="skill-logo logo-html" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23fff0e8'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-family='Arial,sans-serif' font-size='26' font-weight='700' fill='%23dc6334'%3E5%3C/text%3E%3C/svg%3E" alt="HTML5 logo" />
             <h3>HTML</h3>
             <p>3 years experience</p>
           </article>
-          <article class="skill-card">
-            <span class="skill-logo logo-css" aria-hidden="true">3</span>
+          <article class="skill skill-card">
+            <img class="skill-logo logo-css" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23eaf1ff'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-family='Arial,sans-serif' font-size='26' font-weight='700' fill='%23356bd6'%3E3%3C/text%3E%3C/svg%3E" alt="CSS3 logo" />
             <h3>CSS</h3>
             <p>3 years experience</p>
           </article>
-          <article class="skill-card">
-            <span class="skill-logo logo-js" aria-hidden="true">JS</span>
+          <article class="skill skill-card">
+            <img class="skill-logo logo-js" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23fff7d9'/%3E%3Ctext x='32' y='41' text-anchor='middle' font-family='Arial,sans-serif' font-size='20' font-weight='700' fill='%23987600'%3EJS%3C/text%3E%3C/svg%3E" alt="JavaScript logo" />
             <h3>JavaScript</h3>
             <p>2 years experience</p>
           </article>
-          <article class="skill-card">
-            <span class="skill-logo logo-python" aria-hidden="true">Py</span>
+          <article class="skill skill-card">
+            <img class="skill-logo logo-python" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23eaf4e9'/%3E%3Ctext x='32' y='41' text-anchor='middle' font-family='Arial,sans-serif' font-size='20' font-weight='700' fill='%23377c66'%3EPy%3C/text%3E%3C/svg%3E" alt="Python logo" />
             <h3>Python</h3>
             <p>2 years experience</p>
           </article>
-          <article class="skill-card">
-            <span class="skill-logo logo-react" aria-hidden="true">⚛</span>
+          <article class="skill skill-card">
+            <img class="skill-logo logo-react" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23e9f6f7'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-family='Arial,sans-serif' font-size='27' font-weight='700' fill='%232793a4'%3E%E2%9A%9B%3C/text%3E%3C/svg%3E" alt="React logo" />
             <h3>React</h3>
             <p>1 year experience</p>
-          </article>
-          <article class="skill-card">
-            <span class="skill-logo logo-sql" aria-hidden="true">SQL</span>
-            <h3>SQL</h3>
-            <p>2 years experience</p>
           </article>
         </div>
       </section>
@@ -168,17 +163,17 @@
           <p>What collaborators say about working together.</p>
         </div>
         <div class="recommendations-grid" id="recommendation_list" aria-live="polite">
-          <article class="recommendation-card">
+          <article class="recommendation recommendation-card">
             <span class="quote-mark" aria-hidden="true">“</span>
             <blockquote>Jaime has a rare ability to make complex ideas feel approachable. He brings curiosity, care, and a thoughtful eye to every project.</blockquote>
             <p class="recommendation-author">— Sofia Mendoza <span>Product designer</span></p>
           </article>
-          <article class="recommendation-card">
+          <article class="recommendation recommendation-card">
             <span class="quote-mark" aria-hidden="true">“</span>
             <blockquote>Working with Jaime was a pleasure. He listens closely, communicates clearly, and always looks for a useful solution rather than a quick shortcut.</blockquote>
             <p class="recommendation-author">— Mateo Rojas <span>Data analyst</span></p>
           </article>
-          <article class="recommendation-card">
+          <article class="recommendation recommendation-card">
             <span class="quote-mark" aria-hidden="true">“</span>
             <blockquote>Jaime brings great energy to a team and follows through on the details. His willingness to learn makes him a wonderful collaborator.</blockquote>
             <p class="recommendation-author">— Elena Vargas <span>Frontend engineer</span></p>
@@ -209,11 +204,13 @@
       <span>© 2025 Jaime Claure</span>
     </footer>
 
-    <a class="home-button" href="#home" id="home_icon" aria-label="Back to top">
-      <svg viewBox="0 0 24 24" aria-hidden="true">
-        <path d="m3 10.5 9-7 9 7M5.5 9v11h13V9M9 20v-6h6v6" />
-      </svg>
-    </a>
+    <div class="iconbutton">
+      <a class="home-button" href="#home" id="home_icon" aria-label="Back to top">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="m3 10.5 9-7 9 7M5.5 9v11h13V9M9 20v-6h6v6" />
+        </svg>
+      </a>
+    </div>
 
     <div class="popup" id="popup" role="dialog" aria-modal="true" aria-labelledby="popup_title" aria-hidden="true">
       <div class="popup-card">
